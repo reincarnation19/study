@@ -1,0 +1,79 @@
+# 프로젝트명
+
+## 1. 프로젝트 개요
+- 작성자:
+- 소속 조:
+- 개발 기간:
+- 프로젝트 목적:
+
+## 2. 사용 기술
+- Language:
+- Framework:
+- Hardware:
+- Development Environment:
+
+## 3. 주요 기능
+- 기능 1
+- 기능 2
+- 기능 3
+
+## 4. 시스템 구성도
+
+## 5. 회로도 및 하드웨어 구성
+
+## 6. 소스코드 구조
+
+## 7. 실행 방법
+
+## 8. 실행 결과
+- 실행 화면
+- 시연 영상
+- 테스트 결과
+
+## 9. 트러블슈팅
+- 발생한 문제
+- 문제 원인
+- 해결 방법
+
+## 10. 학습 내용 및 개선 방향
+
+
+
+### 소스
+
+### 와이파이 설정
+
+```
+
+집 와이파이 
+AT+CWMODE=1
+AT+CWJAP="SK_WiFiGIGA9E36_5G","BAV78@8706"
+AT+CIFSR       -->  +CIFSR:STAIP,"192.168.45.137"
+
+공유기
+AT+CWMODE=2
+AT*CWSAP="ESP-1307","pw",1,3
+AT+CIFSR
+
+TCP 서버설정
+AT+CIPMUX=1
+AT+CIPSERVER=1,333
+AT+CIPSEND=0,9
+
+
+```
+
+## 웹서버
+
+09_메카넘휠제어구조및웹서버.md
+
+```shell
+
+python -m pip install streamlit 
+python -m pip install pyserial
+
+python -m streamlit run wheelControl_streamlit.py
+```
+
+```shell
+python -m streamlit run esp01_wifi_monitor.py
